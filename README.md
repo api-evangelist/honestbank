@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Honestbank is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
+Honestbank is an Indonesian digital banking platform offering a range of financial services including savings accounts, payments, and cash‑back rewards. The company focuses on providing seamless, mobile‑first experiences for consumers and businesses, integrating QRIS, Visa, and other payment methods. While currently the public API documentation is not openly available, Honestbank’s services are built on modern APIs that enable secure transactions and real‑time account management. This profile reflects the company’s public presence and available information as of 2026.
 
-**Areas:** Cashback · QRIS · Visa · Indonesia
+**Areas:** Cashback · QRIS · Visa · Banking · Indonesia
 
 ## Honestbank on APIs.io
 
@@ -90,30 +90,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.honest.co.id/)
 - [Blog](https://www.honest.co.id/blog)
 - [Security](https://honest.co.id/vulnerability-disclosure-policy)
-- [Terms of service](https://www.honest.co.id/en/terms-and-conditions)
+- [Terms of service](https://www.honest.co.iden/terms-and-conditions)
 - [Privacy policy](https://www.honest.co.id/en/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 9.6** — minimal · rubric 0.27.0 · scored 2026-12-04
+**Kin Score 10.4** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 28.6 |
+| Discoverability | 46.4 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 2.4 |
-| Access clarity | 21.1 |
+| Access clarity | 17.0 |
 
-**Agent readiness 3.1** — human-only
+**Agent readiness 0.0** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
@@ -132,6 +132,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 19.6** — Horizontal (data, software, accessibility, platform)
 
